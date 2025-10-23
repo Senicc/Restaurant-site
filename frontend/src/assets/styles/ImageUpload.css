@@ -1,0 +1,156 @@
+.image-upload {
+  width: 100%;
+}
+
+.upload-area {
+  border: 2px dashed var(--primary-color);
+  border-radius: 10px;
+  padding: 40px 20px;
+  text-align: center;
+  background-color: rgba(212, 88, 42, 0.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.upload-area.drag-over {
+  border-color: var(--secondary-color);
+  background-color: rgba(212, 88, 42, 0.15);
+  transform: scale(1.02);
+}
+
+.upload-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.upload-icon {
+  font-size: 48px;
+  margin: 0;
+}
+
+.upload-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--secondary-color);
+  margin: 0;
+}
+
+.upload-subtext {
+  color: #999;
+  margin: 0;
+}
+
+.btn-select {
+  background-color: var(--primary-color);
+  color: white;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-select:hover {
+  background-color: #c24620;
+  transform: translateY(-2px);
+}
+
+/* Preview */
+.preview-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.preview-image {
+  max-width: 300px;
+  max-height: 300px;
+  border-radius: 8px;
+  object-fit: contain;
+  box-shadow: var(--shadow);
+}
+
+.btn-change {
+  background-color: var(--secondary-color);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-change:hover {
+  background-color: #1a252f;
+  transform: translateY(-2px);
+}
+
+/* Upload Info */
+.upload-info {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: var(--light-bg);
+  border-radius: 8px;
+}
+
+.file-name {
+  margin: 0 0 5px 0;
+  color: var(--secondary-color);
+  font-weight: 600;
+}
+
+.file-size {
+  margin: 0;
+  color: #999;
+  font-size: 14px;
+}
+
+/* Progress Bar */
+.progress-bar {
+  width: 100%;
+  height: 30px;
+  background-color: #ddd;
+  border-radius: 15px;
+  margin: 15px 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--primary-color), #e8b4a4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-weight: 600;
+  font-size: 12px;
+  transition: width 0.3s ease;
+  border-radius: 15px;
+}
+
+@media (max-width: 768px) {
+  .upload-area {
+    padding: 30px 15px;
+  }
+
+  .upload-icon {
+    font-size: 36px;
+  }
+
+  .upload-text {
+    font-size: 16px;
+  }
+
+  .preview-image {
+    max-width: 200px;
+    max-height: 200px;
+  }
+}

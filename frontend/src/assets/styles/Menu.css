@@ -1,0 +1,98 @@
+.menu-page {
+  padding: 60px 0;
+  background-color: var(--light-bg);
+  min-height: 80vh;
+}
+
+.menu-page > .container {
+  max-width: 1200px;
+}
+
+.menu-page h1 {
+  text-align: center;
+  color: var(--secondary-color);
+  margin-bottom: 50px;
+  font-size: 40px;
+}
+
+/* Menus Tabs */
+.menus-tabs {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 50px;
+  overflow-x: auto;
+  padding-bottom: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.menu-tab {
+  background-color: white;
+  border: 2px solid var(--border-color);
+  padding: 12px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--text-color);
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.menu-tab:hover {
+  border-color: var(--primary-color);
+  color: var(--primary-color);
+}
+
+.menu-tab.active {
+  background-color: var(--primary-color);
+  border-color: var(--primary-color);
+  color: white;
+}
+
+/* Plats Section */
+.plats-section {
+  animation: fadeIn 0.5s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.plats-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.no-plats {
+  text-align: center;
+  font-size: 18px;
+  color: #999;
+  padding: 40px;
+}
+
+@media (max-width: 768px) {
+  .menu-page h1 {
+    font-size: 28px;
+  }
+
+  .menus-tabs {
+    justify-content: flex-start;
+  }
+
+  .menu-tab {
+    padding: 10px 20px;
+    font-size: 14px;
+  }
+
+  .plats-grid {
+    grid-template-columns: 1fr;
+  }
+}
